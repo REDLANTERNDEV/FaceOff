@@ -42,6 +42,8 @@ Exit codes: `0` ok, `1` error, `2` restart needed.
 
 No exe? [`scripts/faceit-off.bat`](scripts/faceit-off.bat) and [`scripts/faceit-on.bat`](scripts/faceit-on.bat) do the same thing. Run them as admin.
 
+Questions? Leave a comment in [this thread](https://github.com/REDLANTERNDEV/FaceOff/discussions/1).
+
 ## Build
 
 ```
